@@ -1,0 +1,9 @@
+{
+  "name": "LEVEL UP — личная система",
+  "short_name": "LEVEL UP",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#111713",
+  "theme_color": "#111713",
+  "lang": "ru"
+}
